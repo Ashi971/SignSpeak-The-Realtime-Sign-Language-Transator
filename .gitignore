@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venvvenv/
+
+# IDE
+.idea/
+
+# Models & datasets
+*.h5
+dataset/
+
+# Node / builds
+node_modules/
+dist/
+*.msi
+
+# Media & docs
+*.pdf
+*.jpg
+*.png
